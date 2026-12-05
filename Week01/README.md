@@ -18,10 +18,8 @@ Set up a Python development environment (VS Code, Python and Jupyter extensions)
 | 7 | Caesar cipher encrypt/decrypt, plus a brute-force attack |
 | 8 | Hangman game |
 
-### Evidence
-![VS Code setup](screenshots/setup.png)
-![Password checker output](screenshots/password.png)
-![Caesar cipher brute force](screenshots/caesar.png)
+### Evidence for week one Quiz
+<img width="505" height="313" alt="image" src="https://github.com/user-attachments/assets/292e573f-e6b6-457e-9b5f-280a6c1d39db" />
 
 ## How It Works
 **Password checker:** checks the password against four rules (length, uppercase, lowercase, special character) using `len()`, `isupper()`, `islower()` and the `in` keyword. It collects every rule the password fails and reports them all together, so the user can fix everything in one go.
