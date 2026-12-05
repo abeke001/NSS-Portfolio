@@ -8,7 +8,6 @@ Set up a Python development environment (VS Code, Python and Jupyter extensions)
 - Completed all eight exercises in [`Week01_Python_Fundamentals.ipynb`](Week01_Python_Fundamentals.ipynb):
 
 | Exercise | Topic |
-|---|---|
 | 1 | Arithmetic operators (`+ - * / % **`) |
 | 2 | Lists, tuples, dictionaries, sets and strings |
 | 3 | Conditions with user input |
@@ -29,7 +28,6 @@ Set up a Python development environment (VS Code, Python and Jupyter extensions)
 **Input validation:** the vowel checker and Hangman both reject unexpected input, such as empty input, digits or more than one character, instead of crashing or behaving wrongly.
 
 ## Challenges & Fixes
-- *[Add anything that actually went wrong for you, e.g. the interpreter not being selected, the Jupyter kernel prompt, or an error you debugged.]*
 - In the Caesar cipher, shifting near the end of the alphabet at first produced symbols instead of letters. Subtracting `ord('A')` before shifting and applying `% 26` fixed the wrap-around.
 
 ## Reflection
