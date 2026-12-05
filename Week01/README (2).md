@@ -24,9 +24,7 @@ This week had three parts:
 | 8 | Hangman game |
 
 ### Evidence
-All outputs are saved in the notebook. VS Code setup:
-
-![VS Code setup](screenshots/setup.png)
+All outputs are saved in the notebook.
 
 ## How It Works
 **Password checker:** checks the password against four rules (length, uppercase, lowercase, special character) using `len()`, `isupper()`, `islower()` and the `in` keyword. It collects every rule the password fails and reports them all together, so the user can fix everything in one go.
@@ -42,7 +40,8 @@ All outputs are saved in the notebook. VS Code setup:
 ## Weekly Quiz
 Score: [X/Y]
 
-![Week 1 quiz result](screenshots/quiz.png)
+<img width="442" height="260" alt="image" src="https://github.com/user-attachments/assets/6811afec-7c4f-43d3-b95c-0fa346a04489" />
+
 
 ## Reflection
 This lab looked like basic Python practice, but two exercises raised real security points.
