@@ -36,8 +36,8 @@ All outputs are saved in the notebook.
 ## Challenges & Fixes
 - In the Caesar cipher, shifting near the end of the alphabet at first produced symbols instead of letters. Subtracting `ord('A')` before shifting and applying `% 26` fixed the wrap-around.
 
-## Weekly Quiz
-Score: [X/Y]
+## Week 1 Quiz
+
 
 <img width="442" height="260" alt="image" src="https://github.com/user-attachments/assets/6811afec-7c4f-43d3-b95c-0fa346a04489" />
 
