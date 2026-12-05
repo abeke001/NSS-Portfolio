@@ -30,7 +30,7 @@ Set up a Python development environment (VS Code, Python and Jupyter extensions)
 <img width="91" height="50" alt="image" src="https://github.com/user-attachments/assets/112c4404-d4d7-43c8-8eae-f5d8ba44f431" />
 
 | 8 | Hangman game |
-<img width="305" height="317" alt="image" src="https://github.com/user-attachments/assets/f861df8b-81d2-475e-823f-6619b18985f9" />
+<img width="314" height="312" alt="image" src="https://github.com/user-attachments/assets/051241fc-674f-41bb-a1c2-7b7b7fcd82d1" />
 
 
 ### Evidence for week one Quiz
