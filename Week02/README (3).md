@@ -16,8 +16,7 @@ This week was about sending an encrypted message between two Python programs ove
 **How to run it:** install the library with `pip install cryptography`, run `generate_keys.py` once, start `receiver.py` in one terminal and then run `sender.py` in another.
 
 ### Evidence
-![Receiver and sender running](screenshots/lab_run.png)
-![Tamper demo](screenshots/tamper_demo.png)
+
 
 ## How It Works
 First, `generate_keys.py` creates the two keys. The public key can be given to anyone, but the private key has to stay with the receiver.
