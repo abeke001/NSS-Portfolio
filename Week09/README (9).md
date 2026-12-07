@@ -36,6 +36,11 @@ No single defence is enough, so like the defence-in-depth idea from Week 4 they 
 - **Verifying model sources**, only running models from trusted sources and checking their hashes (the SolarWinds supply-chain lesson from Week 1).
 - **Secure fine-tuning and data handling**, vetting and cleaning any training data and removing personal data (against poisoning and inversion).
 
+
+Evidence of Quiz
+<img width="547" height="177" alt="image" src="https://github.com/user-attachments/assets/0e1219f0-7b55-4d95-983f-e2d37c6c86bb" />
+
+
 ## Reflection
 The biggest shift this week was realising that an AI model is itself an attack surface, not just a tool. In the earlier weeks the targets were networks, files and web apps, where attacks need code or technical access. Here the "input" is plain English, which makes some attacks far easier: prompt injection needs no code at all, just carefully worded language, so almost anyone can attempt it. That's genuinely different from the rest of the module.
 
